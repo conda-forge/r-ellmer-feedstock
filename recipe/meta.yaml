@@ -3,7 +3,7 @@
 
 package:
   name: r-ellmer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5f150068eb0978d254611a09962342f0bceffef938a8c8c1d261ef1482f870a1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
